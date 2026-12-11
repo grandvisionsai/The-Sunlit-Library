@@ -1,0 +1,6 @@
+{
+  "name": "cathedral-library",
+  "private": true,
+  "type": "module",
+  "description": "The Sunlit Library: a procedural three.js film with a synthesized score. No external assets."
+}
