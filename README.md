@@ -28,7 +28,7 @@ Every frame is rendered programmatically in headless Chrome and piped into `ffmp
 
 ## How It Was Made
 
-Written by **Claude Sonnet 5.5** in Claude Code in a single session, from a description of the scene, in about **30 minutes** of work plus the final render. The loop was: render test frames and a low-resolution preview, look at them, tune, repeat.
+Written by **Claude Sonnet** in Claude Code in a single session, from a description of the scene, in about **30 minutes** of work plus the final render. The loop was: render test frames and a low-resolution preview, look at them, tune, repeat.
 
 ## Build Cost
 
@@ -38,7 +38,7 @@ Written by **Claude Sonnet 5.5** in Claude Code in a single session, from a desc
 | Output | 0.24 M | $2.45 |
 | Cache writes | 0.46 M | $1.84 |
 | Uncached input | under 1 K | under $0.01 |
-| **Total (Claude Sonnet 5.5)** | **23.4 M** | **$6.57** |
+| **Total (Claude Sonnet)** | **23.4 M** | **$6.57** |
 
 Token counts from the session log at API list prices: $2 input and $10 output per million tokens, $4 for 1-hour cache writes, $0.10 for cache reads. It is the pay-as-you-go equivalent. Rendering was done locally.
 
